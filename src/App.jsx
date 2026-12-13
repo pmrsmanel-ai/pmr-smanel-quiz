@@ -36,23 +36,23 @@ function Landing(){
 
         <section className="relative z-10">
           <div className="inline-flex items-center gap-2 rounded-full border border-rose-100 bg-white px-4 py-2 text-xs font-extrabold tracking-wide text-[#b91c2b] shadow-sm">
-            <span className="animate-pulse">♥</span>
+            <span className="animate-pulse">â™¥</span>
             LIVE QUIZ
-            <span className="text-rose-300">•</span>
+            <span className="text-rose-300">â€¢</span>
             PMR WIRA
-            <span>✨</span>
+            <span>âœ¨</span>
           </div>
 
           <div className="mt-7">
             <div className="mb-2 text-lg font-bold text-[#b91c2b]">
-              Hai, teman-teman! 👋
+              Hai, teman-teman! ðŸ‘‹
             </div>
 
             <h1 className="max-w-2xl text-[2.45rem] font-black leading-[1.12] tracking-tight text-[#302735] sm:text-5xl md:text-6xl">
               Halo, TIM
               <span className="block text-[#b91c2b]">
                 PMR SMANEL!
-                <span className="ml-2 inline-block">♥</span>
+                <span className="ml-2 inline-block">â™¥</span>
               </span>
             </h1>
 
@@ -70,7 +70,7 @@ function Landing(){
             >
               <span>Gabung Kuis</span>
               <ChevronRight size={19} className="transition group-hover:translate-x-1"/>
-              <span>🎮</span>
+              <span>ðŸŽ®</span>
             </Link>
 
             <Link
@@ -100,11 +100,11 @@ function Landing(){
 
         <section className="relative z-10 mx-auto w-full min-w-0 max-w-xl">
           <div className="absolute -right-3 -top-7 z-20 flex h-16 w-16 rotate-12 items-center justify-center rounded-2xl border-4 border-white bg-[#ffe1e5] text-3xl shadow-lg">
-            ⭐
+            â­
           </div>
 
           <div className="absolute -bottom-5 -left-4 z-20 flex h-14 w-14 -rotate-12 items-center justify-center rounded-2xl border-4 border-white bg-white text-3xl shadow-lg">
-            💗
+            ðŸ’—
           </div>
 
           <div className="relative overflow-hidden rounded-[26px] bg-gradient-to-br from-[#d12b39] via-[#bd202e] to-[#991b2b] p-5 text-white shadow-xl shadow-red-200/70 sm:rounded-[34px] sm:p-9">
@@ -127,7 +127,7 @@ function Landing(){
             </div>
 
             <div className="relative my-6 rounded-[22px] sm:my-9 sm:rounded-[25px] border border-white/15 bg-white/10 p-5 text-center backdrop-blur-sm sm:my-9 sm:p-6">
-              <div className="text-6xl sm:text-7xl">🦺</div>
+              <div className="text-6xl sm:text-7xl">ðŸ¦º</div>
               <div className="mt-3 text-2xl font-black leading-tight sm:text-3xl">
                 Siap Jadi
                 <br/>
@@ -137,9 +137,9 @@ function Landing(){
                 Belajar, berlatih, dan berkompetisi bersama!
               </p>
               <div className="mt-4 flex justify-center gap-2 text-xl">
-                <span>❤️</span>
-                <span>✨</span>
-                <span>⭐</span>
+                <span>â¤ï¸</span>
+                <span>âœ¨</span>
+                <span>â­</span>
               </div>
             </div>
 
@@ -151,12 +151,12 @@ function Landing(){
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white/20">
                   <Users size={22}/>
                 </div>
-                <div className="font-extrabold">Peserta 🎀</div>
+                <div className="font-extrabold">Peserta ðŸŽ€</div>
                 <div className="mt-1 text-xs leading-5 text-rose-100">
                   Yuk, ikutan kuis!
                 </div>
                 <div className="mt-3 text-xs font-bold text-white">
-                  Gabung sekarang →
+                  Gabung sekarang â†’
                 </div>
               </Link>
 
@@ -164,7 +164,7 @@ function Landing(){
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white/20">
                   <ShieldCheck size={22}/>
                 </div>
-                <div className="font-extrabold">Admin ⭐</div>
+                <div className="font-extrabold">Admin â­</div>
                 <div className="mt-1 text-xs leading-5 text-rose-100">
                   Kelola permainan.
                 </div>
@@ -176,7 +176,7 @@ function Landing(){
 
             <div className="relative mt-6 flex items-center justify-center gap-2 text-xs font-semibold text-rose-100">
               <span>Made with</span>
-              <span className="text-base text-white">♥</span>
+              <span className="text-base text-white">â™¥</span>
               <span>for PMR SMANEL</span>
             </div>
           </div>
@@ -185,10 +185,10 @@ function Landing(){
 
       <footer className="border-t border-rose-100 bg-white/80 px-5 py-6 text-center text-xs text-[#81747b]">
         <div className="font-semibold">
-          © {new Date().getFullYear()} PMR SMANEL Quiz
+          Â© {new Date().getFullYear()} PMR SMANEL Quiz
         </div>
         <div className="mt-1">
-          SMAN 1 Aikmel • Belajar dengan semangat, berbagi dengan hati ♥
+          SMAN 1 Aikmel â€¢ Belajar dengan semangat, berbagi dengan hati â™¥
         </div>
       </footer>
     </div>
@@ -225,7 +225,7 @@ function AdminLogin(){
       <div className="relative w-full max-w-md">
 
         <div className="absolute -right-2 -top-5 z-10 flex h-14 w-14 rotate-12 items-center justify-center rounded-2xl border-4 border-white bg-[#ffe3e7] text-2xl shadow-lg">
-          ⭐
+          â­
         </div>
 
         <div className="card overflow-hidden rounded-[28px] border border-rose-100 bg-white p-5 shadow-xl shadow-rose-100/70 sm:p-8">
@@ -240,12 +240,12 @@ function AdminLogin(){
             </div>
 
             <div className="mt-5 inline-flex items-center gap-2 rounded-full bg-rose-50 px-4 py-2 text-xs font-bold text-[#b91c2b]">
-              <span>♥</span>
+              <span>â™¥</span>
               AREA ADMIN PMR SMANEL
             </div>
 
             <h1 className="mt-4 text-2xl font-black tracking-tight text-[#302735] sm:text-3xl">
-              Halo, Admin! 👋
+              Halo, Admin! ðŸ‘‹
             </h1>
 
             <p className="mx-auto mt-2 max-w-xs text-sm leading-6 text-[#81747b]">
@@ -315,7 +315,7 @@ function AdminLogin(){
 
           <div className="mt-6 rounded-2xl border border-rose-100 bg-[#fff8f9] p-4 text-center">
             <div className="text-sm font-bold text-[#55434a]">
-              Area khusus administrator 🔐
+              Area khusus administrator ðŸ”
             </div>
             <p className="mt-1 text-xs leading-5 text-[#81747b]">
               Gunakan akun admin yang telah didaftarkan dan diberikan akses oleh pengelola aplikasi.
@@ -333,8 +333,8 @@ function AdminLogin(){
         </div>
 
         <div className="mt-5 text-center text-xs text-[#a18e94]">
-          © {new Date().getFullYear()} PMR SMANEL Quiz
-          <span className="mx-1 text-[#c52230]">♥</span>
+          Â© {new Date().getFullYear()} PMR SMANEL Quiz
+          <span className="mx-1 text-[#c52230]">â™¥</span>
           SMAN 1 Aikmel
         </div>
 
@@ -557,13 +557,13 @@ function AdminDashboard(){
 
         <div className="relative z-10 max-w-2xl">
           <div className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1.5 text-[11px] font-bold tracking-wide text-rose-50">
-            <span>♥</span>
+            <span>â™¥</span>
             PMR SMANEL ADMIN SPACE
-            <span>✨</span>
+            <span>âœ¨</span>
           </div>
 
           <h1 className="mt-5 text-2xl font-black leading-tight sm:text-3xl md:text-4xl">
-            Halo, Admin! 👋
+            Halo, Admin! ðŸ‘‹
             <br/>
             Selamat datang kembali.
           </h1>
@@ -594,7 +594,7 @@ function AdminDashboard(){
         </div>
 
         <div className="pointer-events-none absolute bottom-5 right-5 hidden rotate-12 text-7xl opacity-20 sm:block">
-          🎀
+          ðŸŽ€
         </div>
       </section>
 
@@ -627,7 +627,7 @@ function AdminDashboard(){
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-rose-50 text-[#bd202e]">
                 <BookOpen size={20}/>
               </div>
-              <span className="text-xl">📚</span>
+              <span className="text-xl">ðŸ“š</span>
             </div>
             <div className="mt-4 text-2xl font-black text-[#302735] sm:text-3xl">
               {count}
@@ -642,7 +642,7 @@ function AdminDashboard(){
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-orange-50 text-orange-600">
                 <Radio size={20}/>
               </div>
-              <span className="text-xl">🎮</span>
+              <span className="text-xl">ðŸŽ®</span>
             </div>
             <div className="mt-4 text-2xl font-black text-[#302735] sm:text-3xl">
               {sessions.length}
@@ -657,7 +657,7 @@ function AdminDashboard(){
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-pink-50 text-pink-600">
                 <Users size={20}/>
               </div>
-              <span className="text-xl">👥</span>
+              <span className="text-xl">ðŸ‘¥</span>
             </div>
             <div className="mt-4 text-2xl font-black text-[#302735] sm:text-3xl">
               {participants.length}
@@ -672,7 +672,7 @@ function AdminDashboard(){
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
                 <Activity size={20}/>
               </div>
-              <span className="text-xl">🔥</span>
+              <span className="text-xl">ðŸ”¥</span>
             </div>
             <div className="mt-4 text-2xl font-black text-[#302735] sm:text-3xl">
               {liveCount}
@@ -689,7 +689,7 @@ function AdminDashboard(){
       <section>
         <div className="mb-4">
           <h2 className="text-lg font-extrabold text-[#302735]">
-            Menu Cepat ✨
+            Menu Cepat âœ¨
           </h2>
           <p className="mt-1 text-xs text-[#8b7b82]">
             Pilih aktivitas yang ingin dikelola.
@@ -763,7 +763,7 @@ function AdminDashboard(){
         <div className="flex items-center justify-between gap-3 border-b border-rose-50 p-4 sm:p-5">
           <div>
             <h2 className="font-extrabold text-[#302735]">
-              Sesi Kuis Terbaru 🎀
+              Sesi Kuis Terbaru ðŸŽ€
             </h2>
             <p className="mt-1 text-xs text-[#8b7b82]">
               Pantau kegiatan kuis yang sudah dibuat.
@@ -795,7 +795,7 @@ function AdminDashboard(){
                   <span className="rounded-lg bg-rose-50 px-2 py-1 font-extrabold tracking-wider text-[#b91c2b]">
                     {s.code}
                   </span>
-                  <span>•</span>
+                  <span>â€¢</span>
                   <span>{fmt(s.created_at)}</span>
                 </div>
               </div>
@@ -815,7 +815,7 @@ function AdminDashboard(){
 
           {!latest.length&&(
             <div className="px-5 py-10 text-center">
-              <div className="text-4xl">🎈</div>
+              <div className="text-4xl">ðŸŽˆ</div>
               <div className="mt-3 font-bold text-[#55434a]">
                 Belum ada sesi kuis.
               </div>
@@ -837,7 +837,7 @@ function AdminDashboard(){
 
       {/* FOOTER */}
       <div className="pb-3 text-center text-xs text-[#a18e94]">
-        Made with <span className="text-[#c52230]">♥</span> for PMR SMANEL
+        Made with <span className="text-[#c52230]">â™¥</span> for PMR SMANEL
       </div>
 
     </div>
@@ -1713,8 +1713,8 @@ onChange={e => setSelected(e.target.checked ? questions.map(q => q.id) : [])}
 Tandai semua
 </label>
 </div>
-<div className="border rounded-xl max-h-72 overflow-auto divide-y">{questions.map(q=><label key={q.id} className="p-3 flex gap-2 items-start text-sm"><input type="checkbox" checked={selected.includes(q.id)} onChange={e=>setSelected(v=>e.target.checked?[...v,q.id]:v.filter(x=>x!==q.id))}/><span>{q.question}<span className="block text-xs muted mt-1">{q.materials?.name||'Tanpa materi'} • {typeName(q.question_type)}</span></span></label>)}{!questions.length&&<p className="p-4 text-xs muted">Belum ada bank soal.</p>}</div></div><Btn className="w-full" disabled={busy}>{busy?'Membuat sesi...':'Buat Sesi Kuis'}</Btn></form></div><div className="card xl:col-span-3"><div className="p-5 border-b font-bold">Daftar Sesi</div><div className="divide-y">{sessions.map(s=><div key={s.id} className="p-4 flex flex-wrap items-center gap-3"><div className="flex-1 min-w-40"><div className="font-bold">{s.title}</div><div className="text-xs muted mt-1">Kode: <b className="text-red-700">{s.code}</b> • {fmt(s.created_at)}</div></div><Status value={s.status}/><Link to={`/admin/live/${s.id}`} className="btn btn-outline text-xs">Kelola</Link><button onClick={()=>del(s)} className="text-rose-700"><Trash2 size={16}/></button></div>)}{!sessions.length&&<p className="p-8 text-center muted text-sm">Belum ada sesi kuis.</p>}</div></div></div></>}
-function LiveControl(){const {id}=useParamsSafe();const [session,setSession]=useState(null),[rows,setRows]=useState([]),[participants,setParticipants]=useState([]),[answers,setAnswers]=useState([]),[keys,setKeys]=useState({}),[selectedKey,setSelectedKey]=useState(''),[explanation,setExplanation]=useState(''),[seconds,setSeconds]=useState(0),[msg,setMsg]=useState(''),[busy,setBusy]=useState(false);const current=rows.find(x=>x.id===session?.current_session_question_id);const q=current?.questions;async function load(){const [{data:s},{data:r},{data:p}]=await Promise.all([supabase.from('quiz_sessions').select('*').eq('id',id).maybeSingle(),supabase.from('session_questions').select('*,questions(id,question,question_type,explanation,question_options(*))').eq('session_id',id).order('sort_order'),supabase.from('participants').select('*').eq('session_id',id).order('joined_at')]);setSession(s);setRows(r||[]);setParticipants(p||[]);if(s?.current_session_question_id){const {data:a}=await supabase.from('answers').select('*,participants(display_name,unit_name)').eq('session_question_id',s.current_session_question_id).order('submitted_at');setAnswers(a||[]);const {data:k}=await supabase.from('question_keys').select('*').eq('question_id',r?.find(x=>x.id===s.current_session_question_id)?.questions?.id||'').maybeSingle();if(k){setKeys(k);setSelectedKey(k.correct_value);setExplanation(k.explanation||'')}else{setKeys({});setSelectedKey('');setExplanation('')}}else setAnswers([])}useEffect(()=>{load();const ch=supabase.channel(`admin-live-${id}`).on('postgres_changes',{event:'*',schema:'public',table:'answers'},load).on('postgres_changes',{event:'*',schema:'public',table:'participants',filter:`session_id=eq.${id}`},load).on('postgres_changes',{event:'*',schema:'public',table:'quiz_sessions',filter:`id=eq.${id}`},load).subscribe();return()=>supabase.removeChannel(ch)},[id]);useEffect(()=>{if(!current||current.status!=='open'){setSeconds(0);return}const end=new Date(current.opened_at).getTime()+current.duration_seconds*1000;const tick=()=>setSeconds(Math.max(0,Math.ceil((end-Date.now())/1000)));tick();const t=setInterval(tick,1000);return()=>clearInterval(t)},[current?.id,current?.status,current?.opened_at]);async function start(){setBusy(true);const {error}=await supabase.from('quiz_sessions').update({status:'live',started_at:session.started_at||new Date().toISOString()}).eq('id',id);setBusy(false);setMsg(error?.message||'Sesi dimulai.');load()}async function openQuestion(row){setBusy(true);try{if(current&&current.status==='open')await supabase.from('session_questions').update({status:'closed',closed_at:new Date().toISOString()}).eq('id',current.id);const {error:e}=await supabase.from('session_questions').update({status:'open',opened_at:new Date().toISOString(),closed_at:null}).eq('id',row.id);if(e)throw e;const {error}=await supabase.from('quiz_sessions').update({status:'live',current_session_question_id:row.id}).eq('id',id);if(error)throw error;setMsg(`Soal ${row.sort_order} ditampilkan.`);await load()}catch(e){setMsg(e.message)}finally{setBusy(false)}}async function closeQuestion(){if(!current)return;const {error}=await supabase.from('session_questions').update({status:'closed',closed_at:new Date().toISOString()}).eq('id',current.id);setMsg(error?.message||'Soal ditutup.');load()}async function saveKey(){if(!current||!selectedKey.trim())return setMsg('Isi kunci jawaban terlebih dahulu.');setBusy(true);const {error}=await supabase.rpc('admin_set_session_key',{p_session_question_id:current.id,p_correct_value:selectedKey,p_explanation:explanation});setBusy(false);setMsg(error?.message||'Kunci dikonfirmasi dan jawaban objektif dinilai.');load()}async function reveal(){if(!current)return;const {error}=await supabase.from('session_questions').update({status:'revealed'}).eq('id',current.id);setMsg(error?.message||'Pembahasan dibuka untuk peserta.');load()}async function finish(){if(!confirm('Akhiri sesi kuis? Peserta tidak dapat mengirim jawaban lagi.'))return; if(current?.status==='open')await closeQuestion();const {error}=await supabase.from('quiz_sessions').update({status:'completed',ended_at:new Date().toISOString()}).eq('id',id);setMsg(error?.message||'Sesi selesai.');load()}async function setDuration(v){if(!current)return;const {error}=await supabase.from('session_questions').update({duration_seconds:Number(v)}).eq('id',current.id);setMsg(error?.message||'Durasi diperbarui.');load()}if(!session)return <><PageTitle title="Live Control" desc="Sesi tidak ditemukan."/><Link to="/admin/sessions" className="btn btn-outline">Kembali</Link></>;return <><PageTitle title="Live Control" desc={session.title} action={<Link to="/admin/sessions" className="btn btn-outline">Kembali ke Sesi</Link>}/><Notice message={msg} type={/ditampilkan|dimulai|ditutup|dikonfirmasi|dibuka|diperbarui|selesai/.test(msg)?'success':'error'} onClose={()=>setMsg('')}/><div className="grid sm:grid-cols-3 gap-3 mb-5"><Stat icon={Users} label="Peserta bergabung" value={participants.length}/><Stat icon={BookOpen} label="Jumlah soal" value={rows.length}/><Stat icon={Check} label="Jawaban masuk" value={answers.length}/></div><div className="grid xl:grid-cols-5 gap-5"><div className="xl:col-span-3 space-y-4"><div className="card p-5"><div className="flex justify-between items-start gap-3"><div><div className="text-xs muted">KODE SESI</div><div className="text-3xl font-black tracking-wider text-red-700">{session.code}</div><div className="text-sm muted mt-1">Bagikan kode ini kepada peserta.</div></div><Status value={session.status}/></div><div className="flex flex-wrap gap-2 mt-5">{session.status==='waiting'&&<Btn onClick={start} disabled={busy}><Play size={16}/>Mulai Sesi</Btn>}<Btn variant="danger" onClick={finish} disabled={session.status==='completed'}><Square size={15}/>Akhiri Sesi</Btn></div></div><div className="card p-5"><div className="flex items-center justify-between gap-3"><h2 className="font-bold">Soal Saat Ini</h2>{current&&<span className="pill bg-red-50 text-red-700">Nomor {current.sort_order}</span>}</div>{current?<><div className="text-lg font-bold mt-4">{q?.question}</div><div className="muted text-xs mt-2">{typeName(q?.question_type)} • {current.points} poin • Status: {current.status}</div>{q?.question_options?.length>0&&<div className="grid sm:grid-cols-2 gap-2 mt-4">{q.question_options.sort((a,b)=>a.sort_order-b.sort_order).map(o=><div key={o.id} className="border rounded-xl p-3 text-sm"><b>{o.option_label}.</b> {o.option_text}</div>)}</div>}<div className="flex flex-wrap items-center gap-3 mt-5"><div className="text-3xl font-black tabular-nums">{current.status==='open'?`${Math.floor(seconds/60).toString().padStart(2,'0')}:${(seconds%60).toString().padStart(2,'0')}`:'\u2014'}</div><label className="text-xs muted">Durasi <select className="field inline-block w-24 py-2" value={current.duration_seconds} onChange={e=>setDuration(e.target.value)}><option value="15">15 detik</option><option value="30">30 detik</option><option value="45">45 detik</option><option value="60">60 detik</option><option value="90">90 detik</option><option value="120">120 detik</option></select></label>{current.status==='open'&&<Btn variant="danger" onClick={closeQuestion}>Tutup Jawaban</Btn>}</div><div className="mt-5 border-t pt-4"><div className="font-bold text-sm mb-2">Konfirmasi Kunci Jawaban</div><div className="grid sm:grid-cols-2 gap-2"><Field label="Kunci jawaban" value={selectedKey} onChange={e=>setSelectedKey(e.target.value)} placeholder="Contoh: A / Benar / jawaban"/><TextArea label="Pembahasan" value={explanation} onChange={e=>setExplanation(e.target.value)}/></div><div className="flex flex-wrap gap-2 mt-3"><Btn onClick={saveKey} disabled={busy||current.status==='open'}><Check size={16}/>Simpan Kunci & Nilai</Btn><Btn variant="outline" onClick={reveal} disabled={current.status==='open'}><Eye size={16}/>Buka Pembahasan</Btn></div><p className="muted text-xs mt-2">Tutup soal sebelum mengonfirmasi kunci. Kunci baru akan ditampilkan ke peserta setelah tombol Buka Pembahasan.</p></div></>:<div className="py-10 text-center muted">Belum ada soal yang ditampilkan. Pilih soal dari daftar di bawah.</div>}</div><div className="card"><div className="p-5 border-b font-bold">Urutan Soal</div>{rows.map(row=><div key={row.id} className="p-4 border-b flex items-center gap-3"><div className="w-8 h-8 rounded-lg bg-gray-100 grid place-items-center text-sm font-bold">{row.sort_order}</div><div className="flex-1 min-w-0"><div className="font-semibold text-sm truncate">{row.questions?.question}</div><div className="text-xs muted">{typeName(row.questions?.question_type)} • {row.points} poin</div></div><span className="pill bg-gray-100 text-gray-600">{row.status}</span><Btn variant="outline" className="text-xs !px-3 !py-2" disabled={busy||session.status==='completed'} onClick={()=>openQuestion(row)}>{row.status==='open'?'Tayang':'Tampilkan'}</Btn></div>)}</div></div><div className="xl:col-span-2 space-y-4"><div className="card"><div className="p-4 border-b flex justify-between"><b>Peserta bergabung</b><span className="text-xs muted">{participants.length} orang</span></div><div className="max-h-72 overflow-auto">{participants.map((p,i)=><div key={p.id} className="px-4 py-3 border-b flex justify-between gap-2 text-sm"><div><b>{i+1}. {p.display_name}</b><div className="text-xs muted">{p.unit_name}</div></div><span className="text-[11px] muted">{fmt(p.joined_at)}</span></div>)}{!participants.length&&<p className="p-5 text-sm muted text-center">Belum ada peserta.</p>}</div></div><div className="card"><div className="p-4 border-b"><b>Jawaban soal aktif</b><div className="text-xs muted mt-1">Jawaban yang masuk untuk soal saat ini.</div></div><div className="max-h-96 overflow-auto">{answers.map(a=><div key={a.id} className="px-4 py-3 border-b"><div className="font-semibold text-sm">{a.participants?.display_name||'Peserta'}</div><div className="text-sm mt-1 break-words">{a.answer_text}</div><div className="text-xs muted mt-1">{fmt(a.submitted_at)}</div></div>)}{!answers.length&&<p className="p-5 text-sm muted text-center">Belum ada jawaban masuk.</p>}</div></div></div></div></>}
+<div className="border rounded-xl max-h-72 overflow-auto divide-y">{questions.map(q=><label key={q.id} className="p-3 flex gap-2 items-start text-sm"><input type="checkbox" checked={selected.includes(q.id)} onChange={e=>setSelected(v=>e.target.checked?[...v,q.id]:v.filter(x=>x!==q.id))}/><span>{q.question}<span className="block text-xs muted mt-1">{q.materials?.name||'Tanpa materi'} â€¢ {typeName(q.question_type)}</span></span></label>)}{!questions.length&&<p className="p-4 text-xs muted">Belum ada bank soal.</p>}</div></div><Btn className="w-full" disabled={busy}>{busy?'Membuat sesi...':'Buat Sesi Kuis'}</Btn></form></div><div className="card xl:col-span-3"><div className="p-5 border-b font-bold">Daftar Sesi</div><div className="divide-y">{sessions.map(s=><div key={s.id} className="p-4 flex flex-wrap items-center gap-3"><div className="flex-1 min-w-40"><div className="font-bold">{s.title}</div><div className="text-xs muted mt-1">Kode: <b className="text-red-700">{s.code}</b> â€¢ {fmt(s.created_at)}</div></div><Status value={s.status}/><Link to={`/admin/live/${s.id}`} className="btn btn-outline text-xs">Kelola</Link><button onClick={()=>del(s)} className="text-rose-700"><Trash2 size={16}/></button></div>)}{!sessions.length&&<p className="p-8 text-center muted text-sm">Belum ada sesi kuis.</p>}</div></div></div></>}
+function LiveControl(){const {id}=useParamsSafe();const [session,setSession]=useState(null),[rows,setRows]=useState([]),[participants,setParticipants]=useState([]),[answers,setAnswers]=useState([]),[keys,setKeys]=useState({}),[selectedKey,setSelectedKey]=useState(''),[explanation,setExplanation]=useState(''),[seconds,setSeconds]=useState(0),[msg,setMsg]=useState(''),[busy,setBusy]=useState(false);const current=rows.find(x=>x.id===session?.current_session_question_id);const q=current?.questions;async function load(){const [{data:s},{data:r},{data:p}]=await Promise.all([supabase.from('quiz_sessions').select('*').eq('id',id).maybeSingle(),supabase.from('session_questions').select('*,questions(id,question,question_type,explanation,question_options(*))').eq('session_id',id).order('sort_order'),supabase.from('participants').select('*').eq('session_id',id).order('joined_at')]);setSession(s);setRows(r||[]);setParticipants(p||[]);if(s?.current_session_question_id){const {data:a}=await supabase.from('answers').select('*,participants(display_name,unit_name)').eq('session_question_id',s.current_session_question_id).order('submitted_at');setAnswers(a||[]);const {data:k}=await supabase.from('question_keys').select('*').eq('question_id',r?.find(x=>x.id===s.current_session_question_id)?.questions?.id||'').maybeSingle();if(k){setKeys(k);setSelectedKey(k.correct_value);setExplanation(k.explanation||r?.find(x=>x.id===s.current_session_question_id)?.questions?.explanation||'')}else{setKeys({});setSelectedKey('');setExplanation('')}}else setAnswers([])}useEffect(()=>{load();const ch=supabase.channel(`admin-live-${id}`).on('postgres_changes',{event:'*',schema:'public',table:'answers'},load).on('postgres_changes',{event:'*',schema:'public',table:'participants',filter:`session_id=eq.${id}`},load).on('postgres_changes',{event:'*',schema:'public',table:'quiz_sessions',filter:`id=eq.${id}`},load).subscribe();return()=>supabase.removeChannel(ch)},[id]);useEffect(()=>{if(!current||current.status!=='open'){setSeconds(0);return}const end=new Date(current.opened_at).getTime()+current.duration_seconds*1000;const tick=()=>setSeconds(Math.max(0,Math.ceil((end-Date.now())/1000)));tick();const t=setInterval(tick,1000);return()=>clearInterval(t)},[current?.id,current?.status,current?.opened_at]);async function start(){setBusy(true);const {error}=await supabase.from('quiz_sessions').update({status:'live',started_at:session.started_at||new Date().toISOString()}).eq('id',id);setBusy(false);setMsg(error?.message||'Sesi dimulai.');load()}async function openQuestion(row){setBusy(true);try{if(current&&current.status==='open')await supabase.from('session_questions').update({status:'closed',closed_at:new Date().toISOString()}).eq('id',current.id);const {error:e}=await supabase.from('session_questions').update({status:'open',opened_at:new Date().toISOString(),closed_at:null}).eq('id',row.id);if(e)throw e;const {error}=await supabase.from('quiz_sessions').update({status:'live',current_session_question_id:row.id}).eq('id',id);if(error)throw error;setMsg(`Soal ${row.sort_order} ditampilkan.`);await load()}catch(e){setMsg(e.message)}finally{setBusy(false)}}async function closeQuestion(){if(!current)return;const {error}=await supabase.from('session_questions').update({status:'closed',closed_at:new Date().toISOString()}).eq('id',current.id);setMsg(error?.message||'Soal ditutup.');load()}async function saveKey(){if(!current||!selectedKey.trim())return setMsg('Isi kunci jawaban terlebih dahulu.');setBusy(true);const {error}=await supabase.rpc('admin_set_session_key',{p_session_question_id:current.id,p_correct_value:selectedKey,p_explanation:explanation});setBusy(false);setMsg(error?.message||'Kunci dikonfirmasi dan jawaban objektif dinilai.');load()}async function reveal(){if(!current)return;const {error}=await supabase.from('session_questions').update({status:'revealed'}).eq('id',current.id);setMsg(error?.message||'Pembahasan dibuka untuk peserta.');load()}async function finish(){if(!confirm('Akhiri sesi kuis? Peserta tidak dapat mengirim jawaban lagi.'))return; if(current?.status==='open')await closeQuestion();const {error}=await supabase.from('quiz_sessions').update({status:'completed',ended_at:new Date().toISOString()}).eq('id',id);setMsg(error?.message||'Sesi selesai.');load()}async function setDuration(v){if(!current)return;const {error}=await supabase.from('session_questions').update({duration_seconds:Number(v)}).eq('id',current.id);setMsg(error?.message||'Durasi diperbarui.');load()}if(!session)return <><PageTitle title="Live Control" desc="Sesi tidak ditemukan."/><Link to="/admin/sessions" className="btn btn-outline">Kembali</Link></>;return <><PageTitle title="Live Control" desc={session.title} action={<Link to="/admin/sessions" className="btn btn-outline">Kembali ke Sesi</Link>}/><Notice message={msg} type={/ditampilkan|dimulai|ditutup|dikonfirmasi|dibuka|diperbarui|selesai/.test(msg)?'success':'error'} onClose={()=>setMsg('')}/><div className="grid sm:grid-cols-3 gap-3 mb-5"><Stat icon={Users} label="Peserta bergabung" value={participants.length}/><Stat icon={BookOpen} label="Jumlah soal" value={rows.length}/><Stat icon={Check} label="Jawaban masuk" value={answers.length}/></div><div className="grid xl:grid-cols-5 gap-5"><div className="xl:col-span-3 space-y-4"><div className="card p-5"><div className="flex justify-between items-start gap-3"><div><div className="text-xs muted">KODE SESI</div><div className="text-3xl font-black tracking-wider text-red-700">{session.code}</div><div className="text-sm muted mt-1">Bagikan kode ini kepada peserta.</div></div><Status value={session.status}/></div><div className="flex flex-wrap gap-2 mt-5">{session.status==='waiting'&&<Btn onClick={start} disabled={busy}><Play size={16}/>Mulai Sesi</Btn>}<Btn variant="danger" onClick={finish} disabled={session.status==='completed'}><Square size={15}/>Akhiri Sesi</Btn></div></div><div className="card p-5"><div className="flex items-center justify-between gap-3"><h2 className="font-bold">Soal Saat Ini</h2>{current&&<span className="pill bg-red-50 text-red-700">Nomor {current.sort_order}</span>}</div>{current?<><div className="text-lg font-bold mt-4">{q?.question}</div><div className="muted text-xs mt-2">{typeName(q?.question_type)} â€¢ {current.points} poin â€¢ Status: {current.status}</div>{q?.question_options?.length>0&&<div className="grid sm:grid-cols-2 gap-2 mt-4">{q.question_options.sort((a,b)=>a.sort_order-b.sort_order).map(o=><div key={o.id} className="border rounded-xl p-3 text-sm"><b>{o.option_label}.</b> {o.option_text}</div>)}</div>}<div className="flex flex-wrap items-center gap-3 mt-5"><div className="text-3xl font-black tabular-nums">{current.status==='open'?`${Math.floor(seconds/60).toString().padStart(2,'0')}:${(seconds%60).toString().padStart(2,'0')}`:'\u2014'}</div><label className="text-xs muted">Durasi <select className="field inline-block w-24 py-2" value={current.duration_seconds} onChange={e=>setDuration(e.target.value)}><option value="15">15 detik</option><option value="30">30 detik</option><option value="45">45 detik</option><option value="60">60 detik</option><option value="90">90 detik</option><option value="120">120 detik</option></select></label>{current.status==='open'&&<Btn variant="danger" onClick={closeQuestion}>Tutup Jawaban</Btn>}</div><div className="mt-5 border-t pt-4"><div className="font-bold text-sm mb-2">Konfirmasi Kunci Jawaban</div><div className="grid sm:grid-cols-2 gap-2"><Field label="Kunci jawaban" value={selectedKey} onChange={e=>setSelectedKey(e.target.value)} placeholder="Contoh: A / Benar / jawaban"/><TextArea label="Pembahasan" value={explanation} onChange={e=>setExplanation(e.target.value)}/></div><div className="flex flex-wrap gap-2 mt-3"><Btn onClick={saveKey} disabled={busy||current.status==='open'}><Check size={16}/>Simpan Kunci & Nilai</Btn><Btn variant="outline" onClick={reveal} disabled={current.status==='open'}><Eye size={16}/>Buka Pembahasan</Btn></div><p className="muted text-xs mt-2">Tutup soal sebelum mengonfirmasi kunci. Kunci baru akan ditampilkan ke peserta setelah tombol Buka Pembahasan.</p></div></>:<div className="py-10 text-center muted">Belum ada soal yang ditampilkan. Pilih soal dari daftar di bawah.</div>}</div><div className="card"><div className="p-5 border-b font-bold">Urutan Soal</div>{rows.map(row=><div key={row.id} className="p-4 border-b flex items-center gap-3"><div className="w-8 h-8 rounded-lg bg-gray-100 grid place-items-center text-sm font-bold">{row.sort_order}</div><div className="flex-1 min-w-0"><div className="font-semibold text-sm truncate">{row.questions?.question}</div><div className="text-xs muted">{typeName(row.questions?.question_type)} â€¢ {row.points} poin</div></div><span className="pill bg-gray-100 text-gray-600">{row.status}</span><Btn variant="outline" className="text-xs !px-3 !py-2" disabled={busy||session.status==='completed'} onClick={()=>openQuestion(row)}>{row.status==='open'?'Tayang':'Tampilkan'}</Btn></div>)}</div></div><div className="xl:col-span-2 space-y-4"><div className="card"><div className="p-4 border-b flex justify-between"><b>Peserta bergabung</b><span className="text-xs muted">{participants.length} orang</span></div><div className="max-h-72 overflow-auto">{participants.map((p,i)=><div key={p.id} className="px-4 py-3 border-b flex justify-between gap-2 text-sm"><div><b>{i+1}. {p.display_name}</b><div className="text-xs muted">{p.unit_name}</div></div><span className="text-[11px] muted">{fmt(p.joined_at)}</span></div>)}{!participants.length&&<p className="p-5 text-sm muted text-center">Belum ada peserta.</p>}</div></div><div className="card"><div className="p-4 border-b"><b>Jawaban soal aktif</b><div className="text-xs muted mt-1">Jawaban yang masuk untuk soal saat ini.</div></div><div className="max-h-96 overflow-auto">{answers.map(a=><div key={a.id} className="px-4 py-3 border-b"><div className="font-semibold text-sm">{a.participants?.display_name||'Peserta'}</div><div className="text-sm mt-1 break-words">{a.answer_text}</div><div className="text-xs muted mt-1">{fmt(a.submitted_at)}</div></div>)}{!answers.length&&<p className="p-5 text-sm muted text-center">Belum ada jawaban masuk.</p>}</div></div></div></div></>}
 function useParamsSafe(){const loc=useLocation();const id=loc.pathname.split('/').filter(Boolean).pop()||'';return {id}}
 function Results(){const [sessions,setSessions]=useState([]),[sid,setSid]=useState(''),[data,setData]=useState([]),[msg,setMsg]=useState('');async function load(){const {data}=await supabase.from('quiz_sessions').select('id,title,code,status').order('created_at',{ascending:false});setSessions(data||[]);if(data?.length&&!sid)setSid(data[0].id)}useEffect(()=>{load()},[]);useEffect(()=>{if(!sid)return;supabase.from('answers').select('id,answer_text,score,is_correct,submitted_at,graded_at,participants(display_name,unit_name),essay_grades(feedback),session_questions(sort_order,points,questions(question,question_type))').eq('session_questions.session_id',sid).then(({data,error})=>{setData(data||[]);setMsg(error?.message||'')})},[sid]);const totals=useMemo(()=>{const map={};data.forEach(a=>{const k=a.participants?.display_name+'|'+a.participants?.unit_name;map[k]??={name:a.participants?.display_name,unit:a.participants?.unit_name,score:0,count:0};map[k].score+=Number(a.score||0);map[k].count++});return Object.values(map).sort((a,b)=>b.score-a.score)},[data]);function csv(){const rows=[['Peringkat','Nama','Unit PMR','Total Nilai','Jumlah Jawaban'],...totals.map((p,i)=>[i+1,p.name,p.unit,p.score,p.count])];const blob=new Blob(['\ufeff'+rows.map(r=>r.map(x=>`"${String(x??'').replaceAll('"','""')}"`).join(',')).join('\n')],{type:'text/csv;charset=utf-8;'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='rekap-pmr-smanel.csv';a.click();URL.revokeObjectURL(a.href)}return <><PageTitle title="Hasil & Nilai" desc="Rekap nilai peserta dan unduh leaderboard." action={<Btn variant="outline" onClick={csv} disabled={!totals.length}><Download size={16}/>Ekspor CSV</Btn>}/><Notice message={msg} onClose={()=>setMsg('')}/><div className="card p-4 mt-4"><label className="block max-w-md"><span className="label">Pilih sesi</span><select className="field" value={sid} onChange={e=>setSid(e.target.value)}><option value="">Pilih sesi</option>{sessions.map(s=><option key={s.id} value={s.id}>{s.title} ({s.code})</option>)}</select></label></div><div className="card mt-4"><div className="p-4 border-b font-bold">Leaderboard</div><div className="table-wrap"><table><thead><tr><th>Peringkat</th><th>Nama</th><th>Unit PMR</th><th>Nilai</th><th>Jawaban</th></tr></thead><tbody>{totals.map((p,i)=><tr key={p.name+p.unit}><td className="font-bold">{i+1}</td><td>{p.name}</td><td>{p.unit}</td><td className="font-bold text-red-700">{p.score}</td><td>{p.count}</td></tr>)}{!totals.length&&<tr><td colSpan="5" className="text-center muted py-8">Belum ada data jawaban atau belum memilih sesi.</td></tr>}</tbody></table></div></div><div className="card mt-4"><div className="p-4 border-b font-bold">Detail Jawaban</div><div className="table-wrap"><table><thead><tr><th>Peserta</th><th>Soal</th><th>Jawaban</th><th>Nilai</th><th>Status</th></tr></thead><tbody>{data.map(a=><tr key={a.id}><td>{a.participants?.display_name}<div className="text-xs muted">{a.participants?.unit_name}</div></td><td className="max-w-xs whitespace-normal">{a.session_questions?.questions?.question}</td><td className="max-w-xs whitespace-normal">{a.answer_text}</td><td>{a.score}</td><td>{a.session_questions?.questions?.question_type === 'short'?<EssayGradeCell answer={a} maxPoints={a.session_questions?.points ?? 0} onSaved={()=>supabase.from('answers').select('id,answer_text,score,is_correct,submitted_at,graded_at,participants(display_name,unit_name),essay_grades(feedback),session_questions(sort_order,points,questions(question,question_type))').eq('session_questions.session_id',sid).then(({data})=>setData(data||[]))}/>:a.is_correct===null?'Perlu dinilai':a.is_correct?'Benar':'Salah'}</td></tr>)}</tbody></table></div></div></>}
 function EssayGradeCell({answer,maxPoints,onSaved}){
@@ -1753,7 +1753,7 @@ function EssayGradeCell({answer,maxPoints,onSaved}){
 
   return <div className="min-w-48 space-y-2">
     <div className="text-[10px] muted">
-      {answer.graded_at?'Sudah dinilai':'Belum dinilai'} · Maks. {maxPoints} poin
+      {answer.graded_at?'Sudah dinilai':'Belum dinilai'} Â· Maks. {maxPoints} poin
     </div>
     <div className="flex gap-2 items-center">
       <input
@@ -1785,15 +1785,6 @@ function EssayGradeCell({answer,maxPoints,onSaved}){
 }
 
 function JoinQuiz(){const [code,setCode]=useState(''),[name,setName]=useState(''),[unit,setUnit]=useState(''),[busy,setBusy]=useState(false),[err,setErr]=useState('');const nav=useNavigate();async function join(e){e.preventDefault();setBusy(true);setErr('');const {data,error}=await supabase.rpc('join_quiz',{p_code:code.trim().toUpperCase(),p_name:name.trim(),p_unit:unit.trim()});setBusy(false);if(error){setErr(error.message);return}sessionStorage.setItem('pmr_participant_token',data.token);sessionStorage.setItem('pmr_participant_id',data.participant_id);sessionStorage.setItem('pmr_session_id',data.session_id);nav('/peserta')}return <div className="min-h-screen flex items-center justify-center p-5"><div className="card p-7 w-full max-w-lg"><Brand/><div className="mt-8"><span className="pill bg-blue-50 text-blue-700">AREA PESERTA</span><h1 className="text-2xl font-black mt-3">Gabung Kuis</h1><p className="muted text-sm mt-1">Masukkan kode sesi dari admin untuk bergabung.</p></div><Notice message={err} onClose={()=>setErr('')}/><form onSubmit={join} className="space-y-4 mt-5"><Field label="Kode sesi" value={code} onChange={e=>setCode(e.target.value.toUpperCase())} required placeholder="Contoh: PMR26AB"/><Field label="Nama peserta" value={name} onChange={e=>setName(e.target.value)} required minLength={2} placeholder="Nama lengkap"/><Field label="Asal unit PMR / sekolah" value={unit} onChange={e=>setUnit(e.target.value)} required minLength={2} placeholder="Contoh: PMR Wira SMAN 1 Aikmel"/><Btn className="w-full" disabled={busy}>{busy?'Menghubungkan...':'Masuk Ruang Kuis'}</Btn></form><p className="text-xs muted mt-5 text-center">Tidak perlu membuat akun. Gunakan nama dan unit yang benar.</p><Link to="/" className="block text-center text-sm muted mt-4">Kembali</Link></div></div>}
-function ParticipantRoom(){const token=sessionStorage.getItem('pmr_participant_token'),sessionId=sessionStorage.getItem('pmr_session_id');const [state,setState]=useState(null),[answer,setAnswer]=useState(''),[busy,setBusy]=useState(false),[err,setErr]=useState(''),[success,setSuccess]=useState('');const [participantId]=useState(sessionStorage.getItem('pmr_participant_id'));async function refresh(){if(!token)return;const {data,error}=await supabase.rpc('participant_public_state',{p_token:token});if(error){setErr(error.message);return}setState(data);if(data?.question?.own_answer)setAnswer(data.question.own_answer)}useEffect(()=>{if(!token){return}refresh();const channel=supabase.channel(`participant-${sessionId}`).on('postgres_changes',{event:'*',schema:'public',table:'quiz_sessions',filter:`id=eq.${sessionId}`},refresh).on('postgres_changes',{event:'*',schema:'public',table:'session_questions',filter:`session_id=eq.${sessionId}`},refresh).subscribe();const timer=setInterval(refresh,5000);return()=>{supabase.removeChannel(channel);clearInterval(timer)}},[token,sessionId]);async function submit(e){e.preventDefault();if(!state?.question?.session_question_id)return;setBusy(true);setErr('');setSuccess('');const {error}=await supabase.rpc('submit_quiz_answer',{p_token:token,p_session_question_id:state.question.session_question_id,p_answer:answer});setBusy(false);if(error){setErr(error.message);return}setSuccess('Jawaban berhasil dikirim.');refresh()}if(!token)return <div className="min-h-screen grid place-items-center p-5"><div className="card p-7 max-w-md"><h2 className="font-bold text-xl">Sesi peserta tidak ditemukan</h2><p className="muted text-sm mt-2">Silakan bergabung kembali menggunakan kode sesi.</p><Link to="/gabung" className="btn btn-primary mt-5">Gabung Kuis</Link></div></div>;const q=state?.question;return <div className="min-h-screen bg-slate-50"><header className="bg-white border-b px-4 py-4"><div className="max-w-3xl mx-auto flex items-center justify-between"><Brand/><span className="pill bg-emerald-50 text-emerald-700">Terhubung</span></div></header><main className="max-w-3xl mx-auto p-4 md:p-7"><div className="card p-5 mb-4"><div className="text-xs muted">RUANG KUIS</div><h1 className="text-xl font-black mt-1">{state?.session_title||'Memuat sesi...'}</h1><div className="text-xs muted mt-1">ID Peserta: {participantId?.slice(0,8)}</div></div><Notice message={err} onClose={()=>setErr('')}/><Notice message={success} type="success" onClose={()=>setSuccess('')}/>{state?.session_status==='completed'?<div className="card p-8 text-center"><Trophy size={40} className="mx-auto text-amber-500"/><h2 className="text-2xl font-bold mt-3">Kuis telah selesai</h2><p className="muted text-sm mt-2">Terima kasih telah mengikuti PMR SMANEL Quiz.</p><button className="btn btn-outline mt-5" onClick={()=>{sessionStorage.clear();location.href='/'}}>Keluar</button></div>:!q?<div className="card p-10 text-center"><div className="w-16 h-16 rounded-full bg-red-50 text-red-700 mx-auto grid place-items-center"><Clock3 size={30}/></div><h2 className="text-xl font-bold mt-4">Menunggu admin menampilkan soal</h2><p className="muted text-sm mt-2">Halaman ini akan diperbarui otomatis ketika soal dibuka.</p><div className="loader !border-red-200 !border-t-red-700 mx-auto mt-5"/></div>:<div className="card p-5 md:p-7"><div className="flex justify-between items-center"><span className="pill bg-red-50 text-red-700">SOAL LIVE</span><span className="text-xs muted">{typeName(q.type)} • {q.points} poin</span></div><h2 className="text-xl md:text-2xl font-extrabold leading-relaxed mt-5">{q.text}</h2>{q.status==='revealed'&&<div className="mt-5 bg-emerald-50 text-emerald-900 rounded-xl p-4"><div className="font-bold flex gap-2 items-center"><Check size={17}/>Pembahasan dibuka</div><div className="text-sm mt-2">Kunci jawaban: <b>{q.correct_value||'-'}</b></div><p className="text-sm mt-1">{q.explanation}</p>{q.is_correct!==null&&<div className="text-sm font-bold mt-2">Jawaban Anda: {q.is_correct?'Benar':'Belum tepat'} • {q.score} poin</div>}</div>}{q.status==='open'&&!q.answer_submitted&&<form onSubmit={submit} className="mt-6 space-y-4">{['single','boolean'].includes(q.type)?<div className="space-y-2">{q.options.map((o,i)=><button type="button" key={i} onClick={()=>setAnswer(o.label)} className={cx('answer-option',answer===o.label?'selected':'')}><span className="font-bold mr-3">{o.label}</span>{o.text}</button>)}</div>:<TextArea label={q.type==='short'?'Jawaban singkat':'Jawaban Anda'} value={answer} onChange={e=>setAnswer(e.target.value)} required placeholder="Ketik jawaban di sini..."/>}<Btn className="w-full" disabled={busy||!answer.trim()}>{busy?'Mengirim...':'Kirim Jawaban'}</Btn><p className="text-xs muted text-center">Jawaban dikirim ke admin. Pastikan pilihan Anda sudah benar.</p></form>}{q.status==='open'&&q.answer_submitted&&<div className="mt-6 rounded-xl bg-emerald-50 p-4 text-emerald-800"><div className="flex gap-2 items-center font-bold"><Check size={18}/>Jawaban telah diterima</div><p className="text-sm mt-1">Jawaban Anda: {q.own_answer}</p><p className="text-xs mt-2">{state?.session_status==='live'?'Menunggu soal ditutup dan hasil dibuka admin.':''}</p></div>}{['closed','revealed'].includes(q.status)&&q.status==='closed'&&<div className="mt-6 bg-amber-50 text-amber-800 p-4 rounded-xl text-sm"><b>Soal ditutup.</b> Jawaban tidak dapat dikirim lagi. Tunggu admin membuka pembahasan atau soal berikutnya.</div>}</div>}</main></div>}
+function ParticipantRoom(){const token=sessionStorage.getItem('pmr_participant_token'),sessionId=sessionStorage.getItem('pmr_session_id');const [state,setState]=useState(null),[answer,setAnswer]=useState(''),[busy,setBusy]=useState(false),[err,setErr]=useState(''),[success,setSuccess]=useState('');const [participantId]=useState(sessionStorage.getItem('pmr_participant_id'));async function refresh(){if(!token)return;const {data,error}=await supabase.rpc('participant_public_state',{p_token:token});if(error){setErr(error.message);return}setState(data);if(data?.question?.own_answer)setAnswer(data.question.own_answer)}useEffect(()=>{if(!token){return}refresh();const channel=supabase.channel(`participant-${sessionId}`).on('postgres_changes',{event:'*',schema:'public',table:'quiz_sessions',filter:`id=eq.${sessionId}`},refresh).on('postgres_changes',{event:'*',schema:'public',table:'session_questions',filter:`session_id=eq.${sessionId}`},refresh).subscribe();const timer=setInterval(refresh,5000);return()=>{supabase.removeChannel(channel);clearInterval(timer)}},[token,sessionId]);async function submit(e){e.preventDefault();if(!state?.question?.session_question_id)return;setBusy(true);setErr('');setSuccess('');const {error}=await supabase.rpc('submit_quiz_answer',{p_token:token,p_session_question_id:state.question.session_question_id,p_answer:answer});setBusy(false);if(error){setErr(error.message);return}setSuccess('Jawaban berhasil dikirim.');refresh()}if(!token)return <div className="min-h-screen grid place-items-center p-5"><div className="card p-7 max-w-md"><h2 className="font-bold text-xl">Sesi peserta tidak ditemukan</h2><p className="muted text-sm mt-2">Silakan bergabung kembali menggunakan kode sesi.</p><Link to="/gabung" className="btn btn-primary mt-5">Gabung Kuis</Link></div></div>;const q=state?.question;return <div className="min-h-screen bg-slate-50"><header className="bg-white border-b px-4 py-4"><div className="max-w-3xl mx-auto flex items-center justify-between"><Brand/><span className="pill bg-emerald-50 text-emerald-700">Terhubung</span></div></header><main className="max-w-3xl mx-auto p-4 md:p-7"><div className="card p-5 mb-4"><div className="text-xs muted">RUANG KUIS</div><h1 className="text-xl font-black mt-1">{state?.session_title||'Memuat sesi...'}</h1><div className="text-xs muted mt-1">ID Peserta: {participantId?.slice(0,8)}</div></div><Notice message={err} onClose={()=>setErr('')}/><Notice message={success} type="success" onClose={()=>setSuccess('')}/>{state?.session_status==='completed'?<div className="card p-8 text-center"><Trophy size={40} className="mx-auto text-amber-500"/><h2 className="text-2xl font-bold mt-3">Kuis telah selesai</h2><p className="muted text-sm mt-2">Terima kasih telah mengikuti PMR SMANEL Quiz.</p><button className="btn btn-outline mt-5" onClick={()=>{sessionStorage.clear();location.href='/'}}>Keluar</button></div>:!q?<div className="card p-10 text-center"><div className="w-16 h-16 rounded-full bg-red-50 text-red-700 mx-auto grid place-items-center"><Clock3 size={30}/></div><h2 className="text-xl font-bold mt-4">Menunggu admin menampilkan soal</h2><p className="muted text-sm mt-2">Halaman ini akan diperbarui otomatis ketika soal dibuka.</p><div className="loader !border-red-200 !border-t-red-700 mx-auto mt-5"/></div>:<div className="card p-5 md:p-7"><div className="flex justify-between items-center"><span className="pill bg-red-50 text-red-700">SOAL LIVE</span><span className="text-xs muted">{typeName(q.type)} â€¢ {q.points} poin</span></div><h2 className="text-xl md:text-2xl font-extrabold leading-relaxed mt-5">{q.text}</h2>{q.status==='revealed'&&<div className="mt-5 bg-emerald-50 text-emerald-900 rounded-xl p-4"><div className="font-bold flex gap-2 items-center"><Check size={17}/>Pembahasan dibuka</div><div className="text-sm mt-2">Kunci jawaban: <b>{q.correct_value||'-'}</b></div><p className="text-sm mt-1">{q.explanation}</p>{q.is_correct!==null&&<div className="text-sm font-bold mt-2">Jawaban Anda: {q.is_correct?'Benar':'Belum tepat'} â€¢ {q.score} poin</div>}</div>}{q.status==='open'&&!q.answer_submitted&&<form onSubmit={submit} className="mt-6 space-y-4">{['single','boolean'].includes(q.type)?<div className="space-y-2">{q.options.map((o,i)=><button type="button" key={i} onClick={()=>setAnswer(o.label)} className={cx('answer-option',answer===o.label?'selected':'')}><span className="font-bold mr-3">{o.label}</span>{o.text}</button>)}</div>:<TextArea label={q.type==='short'?'Jawaban singkat':'Jawaban Anda'} value={answer} onChange={e=>setAnswer(e.target.value)} required placeholder="Ketik jawaban di sini..."/>}<Btn className="w-full" disabled={busy||!answer.trim()}>{busy?'Mengirim...':'Kirim Jawaban'}</Btn><p className="text-xs muted text-center">Jawaban dikirim ke admin. Pastikan pilihan Anda sudah benar.</p></form>}{q.status==='open'&&q.answer_submitted&&<div className="mt-6 rounded-xl bg-emerald-50 p-4 text-emerald-800"><div className="flex gap-2 items-center font-bold"><Check size={18}/>Jawaban telah diterima</div><p className="text-sm mt-1">Jawaban Anda: {q.own_answer}</p><p className="text-xs mt-2">{state?.session_status==='live'?'Menunggu soal ditutup dan hasil dibuka admin.':''}</p></div>}{['closed','revealed'].includes(q.status)&&q.status==='closed'&&<div className="mt-6 bg-amber-50 text-amber-800 p-4 rounded-xl text-sm"><b>Soal ditutup.</b> Jawaban tidak dapat dikirim lagi. Tunggu admin membuka pembahasan atau soal berikutnya.</div>}</div>}</main></div>}
 
 export default App
-
-
-
-
-
-
-
-
-
