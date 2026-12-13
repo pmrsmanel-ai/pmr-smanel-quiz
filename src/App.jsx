@@ -160,10 +160,7 @@ function Landing(){
                 </div>
               </Link>
 
-              <Link
-                to="/admin/login"
-                className="group rounded-2xl border border-white/15 bg-white/15 p-4 transition hover:-translate-y-1 hover:bg-white/25"
-              >
+              <div className="rounded-2xl border border-white/15 bg-white/15 p-4">
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white/20">
                   <ShieldCheck size={22}/>
                 </div>
@@ -172,9 +169,9 @@ function Landing(){
                   Kelola permainan.
                 </div>
                 <div className="mt-3 text-xs font-bold text-white">
-                  Masuk di sini →
+                  Area pengelola
                 </div>
-              </Link>
+              </div>
             </div>
 
             <div className="relative mt-6 flex items-center justify-center gap-2 text-xs font-semibold text-rose-100">
