@@ -1,0 +1,496 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================
+   PMR SMANEL QUIZ - CUTE PMR ADVENTURE
+   ========================================= */
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #302735;
+  background: #fffafa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --pmr-red: #b91c2b;
+  --pmr-red-dark: #991b1b;
+  --pmr-red-light: #dc2626;
+  --pmr-pink: #fff0f1;
+  --pmr-pink-strong: #ffe0e3;
+  --pmr-text: #302735;
+  --pmr-muted: #81747b;
+  --pmr-border: #f2e5e7;
+  --pmr-white: #ffffff;
+  --pmr-shadow: 0 8px 25px rgba(120, 35, 48, .07);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 5% 5%, #fff0f1 0, transparent 25%),
+    radial-gradient(circle at 95% 90%, #fff1f2 0, transparent 25%),
+    #fffafa;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Cards */
+
+.card {
+  background: rgba(255, 255, 255, .96);
+  border: 1px solid var(--pmr-border);
+  border-radius: 23px;
+  box-shadow: var(--pmr-shadow);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 30px rgba(120, 35, 48, .10);
+}
+
+/* Form fields */
+
+.field {
+  width: 100%;
+  border: 1.5px solid #f0dfe2;
+  border-radius: 15px;
+  padding: 12px 15px;
+  background: #fffdfd;
+  color: var(--pmr-text);
+  outline: none;
+  transition: border-color .2s, box-shadow .2s, background .2s;
+}
+
+.field::placeholder {
+  color: #b4a5aa;
+}
+
+.field:focus {
+  border-color: var(--pmr-red-light);
+  background: white;
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, .09);
+}
+
+/* Buttons */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 15px;
+  padding: 11px 18px;
+  font-weight: 700;
+  transition: all .2s ease;
+}
+
+.btn:active {
+  transform: scale(.97);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #c52230, #a91525);
+  color: white;
+  box-shadow: 0 5px 12px rgba(185, 28, 43, .18);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #a91525, #8f1420);
+  box-shadow: 0 8px 17px rgba(185, 28, 43, .25);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #fff0f1;
+  color: #a71928;
+  border: 1px solid #ffe0e3;
+}
+
+.btn-secondary:hover {
+  background: #ffe1e4;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1.5px solid #f0dfe2;
+  background: white;
+  color: #55434a;
+}
+
+.btn-outline:hover {
+  border-color: #e9aab2;
+  background: #fff8f8;
+}
+
+.btn-danger {
+  background: #fff0f2;
+  color: #be123c;
+  border: 1px solid #ffe0e6;
+}
+
+.btn-danger:hover {
+  background: #ffe0e6;
+}
+
+/* Text */
+
+.muted {
+  color: var(--pmr-muted);
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 750;
+  margin-bottom: 7px;
+  color: #68545c;
+}
+
+/* Navigation */
+
+.navlink {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 14px;
+  border-radius: 14px;
+  color: #76666d;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all .2s ease;
+}
+
+.navlink:hover {
+  background: #fff4f5;
+  color: var(--pmr-red);
+  transform: translateX(2px);
+}
+
+.navlink.active {
+  background: linear-gradient(100deg, #fff0f1, #ffe5e8);
+  color: var(--pmr-red);
+  font-weight: 800;
+}
+
+/* Pills and badges */
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 800;
+  background: #fff0f1;
+  color: #ad2432;
+}
+
+/* Tables */
+
+.table-wrap {
+  overflow: auto;
+  border-radius: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 13px 15px;
+  border-bottom: 1px solid #f3e9eb;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+th {
+  color: #806e75;
+  font-weight: 750;
+  background: #fff6f7;
+}
+
+tr:hover td {
+  background: #fffafa;
+}
+
+/* Answer options */
+
+.answer-option {
+  border: 1.5px solid #f0e4e6;
+  border-radius: 17px;
+  padding: 15px;
+  text-align: left;
+  width: 100%;
+  background: white;
+  color: var(--pmr-text);
+  transition: all .2s ease;
+}
+
+.answer-option:hover {
+  border-color: #e6a3ab;
+  background: #fff9f9;
+  transform: translateY(-2px);
+}
+
+.answer-option.selected {
+  border-color: var(--pmr-red-light);
+  background: #fff0f1;
+  color: #991b1b;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, .07);
+}
+
+/* Progress */
+
+.progress {
+  height: 9px;
+  background: #f7e9eb;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress > div {
+  height: 100%;
+  background: linear-gradient(90deg, #e34b59, #b91c2b);
+  border-radius: 99px;
+  transition: width .3s ease;
+}
+
+/* Application layout */
+
+.screen {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 0 0, #fff0f1 0, transparent 22%),
+    #fffafa;
+}
+
+.sidebar {
+  width: 245px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, .96);
+  border-right: 1px solid var(--pmr-border);
+}
+
+.content {
+  min-width: 0;
+  flex: 1;
+}
+
+/* Notifications */
+
+.toast {
+  border-radius: 15px;
+  padding: 13px 16px;
+  background: #35262d;
+  color: white;
+  font-size: 13px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+}
+
+/* Loading */
+
+.loader {
+  width: 20px;
+  height: 20px;
+  border: 2.5px solid #ffffff66;
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Cute decorative animation classes */
+
+@keyframes cuteFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes cutePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.035);
+  }
+}
+
+.cute-float {
+  animation: cuteFloat 3s ease-in-out infinite;
+}
+
+.cute-pulse {
+  animation: cutePulse 2.5s ease-in-out infinite;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff5f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #edc5ca;
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d9959e;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .card {
+    border-radius: 19px;
+  }
+
+  .btn {
+    border-radius: 13px;
+  }
+
+  th,
+  td {
+    padding: 11px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE - PMR SMANEL QUIZ
+   ========================================= */
+
+html, body, #root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img, svg {
+  max-width: 100%;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+
+  .card {
+    border-radius: 19px;
+  }
+
+  .field {
+    min-height: 45px;
+    font-size: 16px;
+  }
+
+  .btn {
+    min-height: 44px;
+    padding: 11px 15px;
+  }
+
+  .answer-option {
+    min-height: 52px;
+    padding: 13px;
+  }
+
+  .table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .sidebar {
+    max-width: 85vw;
+  }
+
+  .content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .screen {
+    width: 100%;
+    min-width: 0;
+  }
+
+  th, td {
+    font-size: 12px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .btn {
+    padding-left: 12px;
+    padding-right: 12px;
+    font-size: 13px;
+  }
+
+  .pill {
+    font-size: 10px;
+  }
+}
