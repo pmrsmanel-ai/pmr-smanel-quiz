@@ -494,3 +494,20 @@ img, svg {
     font-size: 10px;
   }
 }
+
+/* PMR SMANEL - Typography refinement */
+.font-black {
+    font-weight: 700 !important;
+}
+
+.font-bold {
+    font-weight: 600 !important;
+}
+
+.font-semibold {
+    font-weight: 500 !important;
+}
+
+strong, b {
+    font-weight: 600;
+}
