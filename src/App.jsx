@@ -1560,6 +1560,57 @@ function QuestionManager() {
             </div>
           </div>
 
+          {invalidCount > 0 && (
+            <div className="rounded-xl border border-rose-200 bg-rose-50/50 p-4 space-y-3">
+              <div>
+                <h4 className="font-bold text-rose-800">
+                  Rincian Kesalahan
+                </h4>
+                <p className="text-xs text-rose-700 mt-1">
+                  Periksa kesalahan berikut dan perbaiki baris Excel yang disebutkan.
+                </p>
+              </div>
+
+              <div className="space-y-3">
+                {errorEntries.map(([error, detail]) => (
+                  <div
+                    key={error}
+                    className="rounded-lg bg-white border border-rose-100 p-3"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <p className="text-sm font-semibold text-slate-800">
+                        {error}
+                      </p>
+                      <span className="rounded-full bg-rose-100 text-rose-700 px-3 py-1 text-xs font-bold">
+                        {detail.count} soal
+                      </span>
+                    </div>
+
+                    <p className="text-xs text-slate-600 mt-2">
+                      Baris Excel:
+                    </p>
+
+                    <div className="flex flex-wrap gap-1 mt-1">
+                      {detail.rows.slice(0, 20).map(row => (
+                        <span
+                          key={row}
+                          className="rounded-md bg-slate-100 px-2 py-1 text-xs text-slate-700"
+                        >
+                          {row}
+                        </span>
+                      ))}
+
+                      {detail.rows.length > 20 && (
+                        <span className="text-xs muted px-2 py-1">
+                          +{detail.rows.length - 20} baris lainnya
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
           <div className="table-wrap">
             <table>
               <thead>
