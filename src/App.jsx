@@ -1437,6 +1437,23 @@ function QuestionManager() {
 
   const validCount = uploadRows.filter(x => !x.errors.length).length;
   const invalidCount = uploadRows.length - validCount;
+  const errorSummary = uploadRows.reduce((summary, item) => {
+    item.errors.forEach(error => {
+      if (!summary[error]) {
+        summary[error] = {
+          count: 0,
+          rows: []
+        };
+      }
+
+      summary[error].count++;
+      summary[error].rows.push(item.rowNumber);
+    });
+
+    return summary;
+  }, {});
+
+  const errorEntries = Object.entries(errorSummary);
 
   return (
     <>
