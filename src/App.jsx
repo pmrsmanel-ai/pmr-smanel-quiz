@@ -854,6 +854,11 @@ function QuestionManager() {
   const [msg, setMsg] = useState('');
   const [uploadRows, setUploadRows] = useState([]);
   const [uploadBusy, setUploadBusy] = useState(false);
+  const [selectedQuestions, setSelectedQuestions] = useState([]);
+  const [deletingQuestions, setDeletingQuestions] = useState(false);
+  const [readingExcel, setReadingExcel] = useState(false);
+  const [uploadProgress, setUploadProgress] = useState(0);
+  const [uploadStage, setUploadStage] = useState('');
 
   const blank = {
     question: '',
@@ -1034,18 +1039,78 @@ function QuestionManager() {
     }
   }
 
-  async function remove(q) {
-    if (!confirm('Hapus soal ini?')) return;
+  async function deleteQuestions(ids, description = 'soal') {
+    if (!ids.length) {
+      setMsg('Pilih soal yang ingin dihapus.');
+      return;
+    }
 
-    const { error } = await supabase
-      .from('questions')
-      .delete()
-      .eq('id', q.id);
+    if (!confirm(
+      `Hapus ${description} sebanyak ${ids.length} soal? Soal yang masih digunakan dalam sesi kuis akan dipertahankan.`
+    )) return;
 
-    setMsg(error?.message || 'Soal dihapus.');
-    load();
+    setDeletingQuestions(true);
+    setMsg('');
+
+    try {
+      const { data: linked, error: linkError } = await supabase
+        .from('session_questions')
+        .select('question_id')
+        .in('question_id', ids);
+
+      if (linkError) throw linkError;
+
+      const blockedIds = new Set(
+        (linked || []).map(item => item.question_id)
+      );
+
+      const safeIds = ids.filter(id => !blockedIds.has(id));
+
+      if (!safeIds.length) {
+        setMsg(
+          `Tidak ada soal yang dihapus. ${blockedIds.size} soal masih digunakan dalam sesi kuis.`
+        );
+        return;
+      }
+
+      const { error } = await supabase
+        .from('questions')
+        .delete()
+        .in('id', safeIds);
+
+      if (error) throw error;
+
+      setSelectedQuestions(previous =>
+        previous.filter(id => !safeIds.includes(id))
+      );
+
+      await load();
+
+      setMsg(
+        `${safeIds.length} soal berhasil dihapus. ` +
+        `${blockedIds.size} soal dipertahankan karena masih digunakan dalam sesi kuis.`
+      );
+    } catch (error) {
+      setMsg('Gagal menghapus soal: ' + error.message);
+    } finally {
+      setDeletingQuestions(false);
+    }
   }
 
+  async function remove(q) {
+    await deleteQuestions([q.id], 'soal ini');
+  }
+
+  async function removeSelected() {
+    await deleteQuestions(selectedQuestions, 'soal terpilih');
+  }
+
+  async function removeAll() {
+    await deleteQuestions(
+      questions.map(q => q.id),
+      'seluruh Bank Soal'
+    );
+  }
   function downloadTemplate() {
     const wb = XLSX.utils.book_new();
 
@@ -1400,7 +1465,7 @@ function QuestionManager() {
         onClose={() => setMsg('')}
       />
 
-      <div className="card mt-4 p-4 space-y-3">
+      <div className="card mt-4 p-4 space-y-4">
         <div>
           <h3 className="font-bold">Upload Quiz dari Excel</h3>
           <p className="text-sm muted mt-1">
@@ -1415,15 +1480,66 @@ function QuestionManager() {
             accept=".xlsx,.xls"
             className="field"
             onChange={readExcel}
+            disabled={readingExcel || uploadBusy}
           />
         </label>
+
+        {readingExcel && (
+          <div className="rounded-xl border p-4 space-y-3">
+            <div className="flex items-center gap-3">
+              <div className="animate-spin rounded-full h-8 w-8 border-4 border-blue-100 border-t-blue-600" />
+              <div>
+                <p className="font-semibold text-sm">
+                  Sedang membaca file Excel
+                </p>
+                <p className="text-xs muted">
+                  Mohon tunggu, file sedang diperiksa.
+                </p>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {uploadBusy && (
+          <div className="rounded-xl border p-4 space-y-3">
+            <div className="flex justify-between items-center gap-3">
+              <div>
+                <p className="font-semibold text-sm">
+                  Mengimpor Bank Soal
+                </p>
+                <p className="text-xs muted mt-1">
+                  {uploadStage}
+                </p>
+              </div>
+              <span className="font-bold text-blue-700 tabular-nums">
+                {uploadProgress}%
+              </span>
+            </div>
+
+            <div
+              className="w-full h-3 rounded-full bg-slate-100 overflow-hidden"
+              role="progressbar"
+              aria-valuenow={uploadProgress}
+              aria-valuemin={0}
+              aria-valuemax={100}
+            >
+              <div
+                className="h-full rounded-full bg-blue-600 transition-all duration-300 ease-out"
+                style={{ width: `${uploadProgress}%` }}
+              />
+            </div>
+
+            <p className="text-xs muted">
+              Jangan tutup halaman selama proses impor berlangsung.
+            </p>
+          </div>
+        )}
 
         <p className="text-xs muted">
           Gunakan template Excel agar nama kolom sesuai format sistem.
           Materi harus sudah tersedia di menu Materi.
         </p>
       </div>
-
       {uploadRows.length > 0 && (
         <div className="card mt-4 p-4 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -1515,10 +1631,63 @@ function QuestionManager() {
       )}
 
       <div className="card mt-4">
+        <div className="p-4 border-b space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 className="font-bold">Daftar Bank Soal</h3>
+              <p className="text-sm muted">
+                Total {questions.length} soal tersedia.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-2">
+              <Btn
+                variant="outline"
+                onClick={removeSelected}
+                disabled={deletingQuestions || selectedQuestions.length === 0}
+              >
+                <Trash2 size={16} />
+                Hapus Terpilih ({selectedQuestions.length})
+              </Btn>
+
+              <Btn
+                variant="outline"
+                onClick={removeAll}
+                disabled={deletingQuestions || questions.length === 0}
+              >
+                <Trash2 size={16} />
+                Hapus Semua
+              </Btn>
+            </div>
+          </div>
+
+          {selectedQuestions.length > 0 && (
+            <p className="text-sm text-blue-700">
+              {selectedQuestions.length} soal dipilih.
+            </p>
+          )}
+        </div>
+
         <div className="table-wrap">
           <table>
             <thead>
               <tr>
+                <th>
+                  <input
+                    type="checkbox"
+                    aria-label="Pilih semua soal"
+                    checked={
+                      questions.length > 0 &&
+                      selectedQuestions.length === questions.length
+                    }
+                    onChange={e => {
+                      setSelectedQuestions(
+                        e.target.checked ? questions.map(q => q.id) : []
+                      );
+                    }}
+                    disabled={deletingQuestions || questions.length === 0}
+                  />
+                </th>
                 <th>Pertanyaan</th>
                 <th>Materi</th>
                 <th>Jenis</th>
@@ -1529,25 +1698,49 @@ function QuestionManager() {
             <tbody>
               {questions.map(q => (
                 <tr key={q.id}>
+                  <td>
+                    <input
+                      type="checkbox"
+                      aria-label="Pilih soal"
+                      checked={selectedQuestions.includes(q.id)}
+                      onChange={e => {
+                        setSelectedQuestions(previous =>
+                          e.target.checked
+                            ? [...previous, q.id]
+                            : previous.filter(id => id !== q.id)
+                        );
+                      }}
+                      disabled={deletingQuestions}
+                    />
+                  </td>
                   <td className="max-w-md whitespace-normal">{q.question}</td>
                   <td>{q.materials?.name || '-'}</td>
                   <td>{({ single: "Pilihan Ganda", boolean: "Benar / Salah", short: "Jawaban Singkat", essay: "Esai", case: "Studi Kasus" }[q.question_type] || q.question_type || "-")}</td>
                   <td>{q.default_points}</td>
                   <td>
                     <div className="flex gap-2">
-                      <button onClick={() => open(q)} className="text-blue-700">
+                      <button
+                        onClick={() => open(q)}
+                        className="text-blue-700"
+                        disabled={deletingQuestions}
+                      >
                         Edit
                       </button>
-                      <button onClick={() => remove(q)} className="text-rose-700">
+                      <button
+                        onClick={() => remove(q)}
+                        className="text-rose-700"
+                        disabled={deletingQuestions}
+                      >
                         Hapus
                       </button>
                     </div>
                   </td>
                 </tr>
               ))}
+
               {!questions.length && (
                 <tr>
-                  <td colSpan="5" className="text-center muted py-8">
+                  <td colSpan="6" className="text-center muted py-8">
                     Belum ada soal. Tambahkan soal pertama.
                   </td>
                 </tr>
@@ -1556,7 +1749,6 @@ function QuestionManager() {
           </table>
         </div>
       </div>
-
       {show && (
         <Modal
           title={edit ? 'Edit Soal' : 'Tambah Soal'}
